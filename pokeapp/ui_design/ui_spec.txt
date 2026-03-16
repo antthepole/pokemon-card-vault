@@ -1,0 +1,14 @@
+
+UI DESIGN GUIDE
+
+Style:
+- Pokédex inspired red/black theme
+- Card grid layout
+- Missing cards shown greyed out
+
+Screens:
+1. Home Dashboard
+2. Scan Card Camera
+3. Set Browser
+4. Card Detail
+5. Collection Value Dashboard
